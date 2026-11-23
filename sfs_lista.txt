@@ -2798,7 +2798,6 @@ SFS-nr	Rubrik
 2010:1793	Förordning (2010:1793) med instruktion för Domarnämnden
 2010:184	Förordning (2010:184) med instruktion för Luftfartsverket
 2010:1842	Finansinspektionens tillkännagivande (2010:1842) om ändring av vissa skadelivräntor
-2010:1846	Konsumentkreditlag (2010:1846)
 2010:185	Förordning (2010:185) med instruktion för Trafikverket
 2010:1855	Förordning (2010:1855) om beräkning av effektiv ränta vid konsumentkrediter
 2010:1856	Förordning (2010:1856) om formulär för förhandsinformation vid konsumentkrediter
@@ -3429,8 +3428,8 @@ SFS-nr	Rubrik
 2016:1020	Förordning (2016:1020) om fastställande av omräknade belopp för tobaksskatt för år 2017
 2016:1021	Finansinspektionens tillkännagivande (2016:1021) om ändring av vissa skadelivräntor
 2016:1022	Förordning (2016:1022) om inkomstgaranti, tjänstepension och vissa försäkringsförmåner för statsråd
-2016:1024	/Rubriken upphör att gälla U:2026-11-20/ Lag (2016:1024) om verksamhet med bostadskrediter /Rubriken träder i kraft I:2026-11-20/ Lag (2016:1024) om verksamhet med bostadskrediter och vissa andra konsumentkrediter
-2016:1033	/Rubriken upphör att gälla U:2026-11-20/ Förordning (2016:1033) om verksamhet med bostadskrediter /Rubriken träder i kraft I:2026-11-20/ Förordning (2016:1033) om verksamhet med bostadskrediter och vissa andra konsumentkrediter
+2016:1024	Lag (2016:1024) om verksamhet med bostadskrediter och vissa andra konsumentkrediter
+2016:1033	Förordning (2016:1033) om verksamhet med bostadskrediter och vissa andra konsumentkrediter
 2016:1034	Förordning (2016:1034) om standardiserat EU-faktablad och beräkning av effektiv ränta vid bostadskrediter
 2016:104	Tillkännagivande (2016:104) av ändring i bihang B till fördraget (2016:104) om internationell järnvägstrafik (COTIF)
 2016:1044	Förordning (2016:1044) om arbetstid vid inlandssjöfart
@@ -4226,7 +4225,6 @@ SFS-nr	Rubrik
 2022:625	Förordning (2022:625) med kompletterande bestämmelser till EU:s bevisupptagningsförordning
 2022:629	Lag (2022:629) om proportionella val i kommuner och regioner
 2022:65	Tillkännagivande (2022:65) av de EU-förordningar som lagen (1994:1708) om EU:s förordningar om strukturstöd och om stöd till utveckling av landsbygden kompletterar
-2022:658	Tillkännagivande (2022:658) enligt marknadsföringslagen (2008:486)
 2022:66	Lag (2022:66) om konsultation i frågor som rör det samiska folket
 2022:666	Terroristbrottslag (2022:666)
 2022:70	Lag (2022:70) om rapportering av betalningstider
@@ -4708,6 +4706,11 @@ SFS-nr	Rubrik
 2026:1863	Förordning (2026:1863) om fastställande av omräknade belopp för tobaksskatt för år 2027
 2026:1864	Försäkringskassans föreskrifter (2026:1864) om ändring av vissa underhållsbidrag år 2027
 2026:1865	Förordning (2026:1865) om urbant avloppsvatten
+2026:1869	Förordning (2026:1869) om fastställande av andelar för fördelning av ålderspensionsavgifter och statliga ålderspensionsavgifter för år 2027
+2026:1870	Förordning (2026:1870) om inkomstbasbelopp för år 2027
+2026:1871	Förordning (2026:1871) om balanstal för år 2027
+2026:1872	Förordning (2026:1872) om inkomstindex för år 2027
+2026:1878	Tillkännagivande (2026:1878) av bilaga I till direktivet om otillbörliga affärsmetoder
 2026:205	Lag (2026:205) med kompletterande bestämmelser till EU:s förordning om hållbarhetsbetyg
 2026:226	Lag (2026:226) om begränsning av bostadskrediter
 2026:235	Förordning (2026:235) om statligt stöd för energiberedskapsåtgärder
