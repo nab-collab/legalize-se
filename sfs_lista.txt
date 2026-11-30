@@ -4711,6 +4711,8 @@ SFS-nr	Rubrik
 2026:1871	Förordning (2026:1871) om balanstal för år 2027
 2026:1872	Förordning (2026:1872) om inkomstindex för år 2027
 2026:1878	Tillkännagivande (2026:1878) av bilaga I till direktivet om otillbörliga affärsmetoder
+2026:1916	Förordning (2026:1916) om gränsvärde för riskskatt för kreditinstitut för beskattningsår som påbörjas under 2027
+2026:1919	Förordning (2026:1919) om skiktgräns för statlig inkomstskatt för beskattningsåret 2027
 2026:205	Lag (2026:205) med kompletterande bestämmelser till EU:s förordning om hållbarhetsbetyg
 2026:226	Lag (2026:226) om begränsning av bostadskrediter
 2026:235	Förordning (2026:235) om statligt stöd för energiberedskapsåtgärder
