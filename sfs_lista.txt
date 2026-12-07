@@ -1822,7 +1822,7 @@ SFS-nr	Rubrik
 2000:1222	Förordning (2000:1222) om internationellt tullsamarbete
 2000:1225	Lag (2000:1225) om straff för smuggling
 2000:130	/Rubriken upphör att gälla U:2027-01-01/ Lag (2000:130) om försvarsunderrättelseverksamhet /Rubriken träder i kraft I:2027-01-01/ Lag (2000:130) om utrikesunderrättelseverksamhet
-2000:131	Förordning (2000:131) om försvarsunderrättelseverksamhet
+2000:131	/Rubriken upphör att gälla U:2027-01-01/ Förordning (2000:131) om försvarsunderrättelseverksamhet /Rubriken träder i kraft I:2027-01-01/ Förordning om utrikesunderrättelseverksamhet
 2000:1329	Förordning (2000:1329) om ränta på återbetalning enligt lagen (1996:1030) om  underhållsstöd för år 2001
 2000:1330	Utsädesförordning (2000:1330)
 2000:1377	Lag (2000:1377) med bemyndigande om utjämning av taxor för vissa lastbilstransporter
@@ -2595,7 +2595,7 @@ SFS-nr	Rubrik
 2008:907	Förordning (2008:907) om fastställande av andelar för fördelning av ålderspensionsavgifter och statliga ålderspensionsavgifter under år 2009
 2008:920	Förordning (2008:920) om fastställande av omräknade belopp för vägavgift för år 2009
 2008:921	Förordning (2008:921) om fastställande av minimipunktskatt på cigaretter för år 2009
-2008:923	Förordning (2008:923) om signalspaning i försvarsunderrättelseverksamhet
+2008:923	/Rubriken upphör att gälla U:2027-01-01/ Förordning (2008:923) om signalspaning i försvarsunderrättelseverksamhet /Rubriken träder i kraft I:2027-01-01/ Förordning om signalspaning i utrikesunderrättelseverksamhet
 2008:936	Förordning (2008:936) om behandling av personuppgifter vid Inspektionen för arbetslöshetsförsäkringen
 2008:962	Lag (2008:962) om valfrihetssystem
 2008:975	Förordning (2008:975) om uppgiftsskyldighet i vissa fall på  socialtjänstens område
@@ -2734,8 +2734,8 @@ SFS-nr	Rubrik
 2009:955	Förordning (2009:955) om statsbidrag till vissa juridiska personer som tillhandahåller meningsfull sysselsättning till personer med psykisk funktionsnedsättning
 2009:956	Förordning (2009:956) om översvämningsrisker
 2009:966	/Rubriken upphör att gälla U:2027-01-01/ Lag (2009:966) om Försvarsunderrättelsedomstol /Rubriken träder i kraft I:2027-01-01/ Lag (2009:966) om Underrättelsedomstol
-2009:968	Förordning (2009:968) med instruktion för Försvarsunderrättelsedomstolen
-2009:969	Förordning (2009:969) med instruktion för Statens inspektion för försvarsunderrättelseverksamheten
+2009:968	/Rubriken upphör att gälla U:2027-01-01/ Förordning (2009:968) med instruktion för Försvarsunderrättelsedomstolen /Rubriken träder i kraft I:2027-01-01/ Förordning med instruktion för Underrättelsedomstolen
+2009:969	/Rubriken upphör att gälla U:2027-01-01/ Förordning (2009:969) med instruktion för Statens inspektion för försvarsunderrättelseverksamheten /Rubriken träder i kraft I:2027-01-01/ Förordning med instruktion för Statens inspektion för  utrikesunderrättelseverksamhet
 2009:974	Förordning (2009:974) med instruktion för Sveriges meteorologiska och hydrologiska institut
 2009:975	Förordning (2009:975) med instruktion för Vetenskapsrådet
 2009:984	Försäkringskassans föreskrifter (2009:984) om procenttal för ändring av vissa underhållsbidrag
@@ -2922,7 +2922,6 @@ SFS-nr	Rubrik
 2011:154	Delgivningsförordning (2011:154)
 2011:1546	Förordning (2011:1546) om bistånd med indrivning av skatter och avgifter inom Europeiska unionen
 2011:155	Förordning (2011:155) om auktorisation av delgivningsföretag
-2011:1553	Förordning (2011:1553) om tillämpning av EU-förordning och avtal om administrativt samarbete och bedrägeribekämpning på mervärdesskatteområdet
 2011:1565	Förordning (2011:1565) om statsbidrag till kostnader för vård av kulturhistoriskt värdefulla fartyg
 2011:1566	Förordning (2011:1566) om ränta på studielån för 2012
 2011:1594	Förordning (2011:1594) om ränta för år 2012 enligt 4 a § lagen (1997:484) om dröjsmålsavgift
@@ -3024,7 +3023,6 @@ SFS-nr	Rubrik
 2012:31	Förordning (2012:31) om stöd till insatser på skogsområdet
 2012:316	Förordning (2012:316) om statsbidrag för viss verksamhet på funktionshindersområdet
 2012:318	Lag (2012:318) om 1996 års Haagkonvention
-2012:331	Förordning (2012:331) om tillämpning av rådets förordning (EU) nr 389/2012 av den 2 maj 2012 om administrativt samarbete i fråga om punktskatter och om upphävande av förordning (EG) nr 2073/2004
 2012:332	Lag (2012:332) om vissa försvarsmaktsanställningar
 2012:34	Förordning (2012:34) om utökade möjligheter till delegering i förvaltningsrätt
 2012:346	Förordning (2012:346) om kvalitets- och säkerhetsnormer vid hantering av mänskliga organ
@@ -3514,7 +3512,7 @@ SFS-nr	Rubrik
 2016:538	Förordning (2016:538) om åtgärder för utbyggnad av bredbandsnät
 2016:561	Lag (2016:561) med kompletterande bestämmelser till EU:s förordning om elektronisk identifiering
 2016:576	Förordning (2016:576) med kompletterande bestämmelser till EU:s förordning om elektronisk identifiering
-2016:602	Förordning (2016:602) om finansiering av Post- och telestyrelsens verksamhet
+2016:602	/Rubriken upphör att gälla U:2027-01-01/ Förordning (2016:602) om finansiering av Post- och telestyrelsens verksamhet /Rubriken träder i kraft I:2027-01-01/ Förordning om finansiering av Digitaliseringsmyndighetens verksamhet
 2016:605	Förordning (2016:605) om tillämpning av Europeiska unionens statsstödsregler
 2016:623	Förordning (2016:623) om redovisningscentraler och beställningscentraler för taxitrafik
 2016:659	Lag (2016:659) om avgiftsfrihet för viss screening inom hälso- och sjukvården
@@ -4713,7 +4711,24 @@ SFS-nr	Rubrik
 2026:1878	Tillkännagivande (2026:1878) av bilaga I till direktivet om otillbörliga affärsmetoder
 2026:1916	Förordning (2026:1916) om gränsvärde för riskskatt för kreditinstitut för beskattningsår som påbörjas under 2027
 2026:1919	Förordning (2026:1919) om skiktgräns för statlig inkomstskatt för beskattningsåret 2027
+2026:1922	Förordning (2026:1922) om ränta vid betalningsskyldighet för underhållsstöd för år 2027
+2026:1923	Förordning (2026:1923) om statsbidrag till öppenvårdsapotek för inhalationsvägledning
+2026:1965	Abortförordning (2026:1965)
+2026:1969	Produktansvarslag (2026:1969)
+2026:1975	Lag (2026:1975) om viss personuppgiftsbehandling vid Jämställdhetsmyndigheten
+2026:1987	Lag (2026:1987) om kommuners och regioners grundläggande beredskap
+2026:1992	Förordning (2026:1992) om kommuners och regioners grundläggande beredskap
+2026:1999	Förordning (2026:1999) om behandling av personuppgifter vid Sveriges utrikes underrättelsetjänst
 2026:205	Lag (2026:205) med kompletterande bestämmelser till EU:s förordning om hållbarhetsbetyg
+2026:2108	Förordning (2026:2108) om ränta på körkortslån för 2027
+2026:2121	Lag (2026:2121) om bevarande och hållbar användning av biologisk mångfald i havsområden utanför nationell jurisdiktion
+2026:2123	Förordning (2026:2123) om bevarande och hållbar användning av biologisk mångfald i havsområden utanför nationell jurisdiktion
+2026:2127	Förordning (2026:2127) om insamling och rapportering av uppgifter om insolvensförfaranden
+2026:2132	Förordning (2026:2132) om ränta för år 2027 enligt 4 a § lagen (1997:484) om  dröjsmålsavgift
+2026:2134	Förordning (2026:2134) om ränta på studielån för 2027
+2026:2138	Förordning (2026:2138) om ränta på lån till hemutrustning för flyktingar och vissa andra utlänningar för 2027
+2026:2139	Lag (2026:2139) om motståndskraft hos kritiska verksamhetsutövare
+2026:2144	Förordning om motståndskraft hos kritiska verksamhetsutövare (2026:2144)
 2026:226	Lag (2026:226) om begränsning av bostadskrediter
 2026:235	Förordning (2026:235) om statligt stöd för energiberedskapsåtgärder
 2026:236	Förordning (2026:236) om upphävande av Ekonomistyrningsverkets föreskrifter och allmänna råd (ESV Cirkulär 1998:11) till förordning (1994:14) om statliga myndigheters betalningar och medelsförvaltning
@@ -7376,3 +7391,4 @@ N2026:4	Förordning om upphävande av Rikspolisstyrelsens föreskrifter och allm
 N2026:5	Förordning om upphävande av Rikspolisstyrelsens föreskrifter och allmänna råd (RPSFS 2012:5) om registrering av efterlysta fordon, registreringsskyltar, personliga skyltar och skyltar för beskickningsfordon, FAP 445-1
 N2026:6	Förordning om upphävande av Pensionsmyndighetens föreskrifter (PFS 2018:5) om fondförvaltares ansökan om att ingå fondavtal
 N2026:7	Förordning om upphävande av Riksförsäkringsverkets föreskrifter (RFFS 2004:1) om behandling av personuppgifter inom socialförsäkringens administration
+N2026:8	Förordning om upphävande av Transportstyrelsens föreskrifter och allmänna råd (TSFS 2012:37) om supermiljöbilspremie
